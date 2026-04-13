@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kokkeriet – Gastronomiske opplevelser | Catering & Private Dining</title>
+  <meta name="description" content="Vi skaper kulinariske opplevelser som setter seg. Fra private dining til store arrangementer – alltid med nordiske råvarer og kompromissløst håndverk. Basert i Trondheim." />
+  <meta name="keywords" content="catering Trondheim, private dining, firmacatering, selskapsmat, kokk til leie, gastronomisk opplevelse, Kokkeriet" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kokkeriet – Gastronomiske opplevelser" />
+  <meta property="og:description" content="Skreddersydde kulinariske opplevelser for private og bedrifter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nb_NO" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Locomotive Scroll CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION (outside scroll container = stays fixed) ─── -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Kokkeriet</a>
+
+      <nav class="nav__links" aria-label="Hovedmeny">
+        <a href="#om-oss"    class="nav__link">Om oss</a>
+        <a href="#tjenester" class="nav__link">Tjenester</a>
+        <a href="#filosofi"  class="nav__link">Filosofi</a>
+        <a href="#kontakt"   class="nav__link">Kontakt</a>
+        <a href="#kontakt"   class="nav__cta">Få tilbud</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="nav__mobile" id="navMobile" aria-hidden="true">
+      <a href="#om-oss"    class="nav__mobile-link">Om oss</a>
+      <a href="#tjenester" class="nav__mobile-link">Tjenester</a>
+      <a href="#filosofi"  class="nav__mobile-link">Filosofi</a>
+      <a href="#kontakt"   class="nav__mobile-link">Kontakt</a>
+      <a href="#kontakt"   class="nav__cta nav__cta--mobile">Få tilbud</a>
+    </div>
+  </header>
+
+
+  <!-- ─── SCROLL CONTAINER ─── -->
+  <div data-scroll-container id="scroll-container">
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section class="hero" data-scroll-section>
+      <div class="hero__bg" data-scroll data-scroll-speed="-3"></div>
+      <div class="hero__vline" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__overline">
+          Trondheim &nbsp;&middot;&nbsp; Catering &nbsp;&middot;&nbsp; Private Dining &nbsp;&middot;&nbsp; Eventer
+        </p>
+
+        <h1 class="hero__title">
+          <span class="hero__line hero__line--1">Gastronomiske</span>
+          <span class="hero__line hero__line--2">opplevelser</span>
+          <span class="hero__line hero__line--3">— skreddersydd for deg.</span>
+        </h1>
+
+        <div class="hero__divider" aria-hidden="true"></div>
+
+        <p class="hero__subtitle">
+          Vi kombinerer nordiske råvarer med kompromissløst håndverk og ekte personlig service.
+          Resultatet er måltider du husker lenge etter at siste tallerken er ryddet.
+        </p>
+
+        <div class="hero__ctas">
+          <a href="#kontakt" class="btn btn--gold">
+            Planlegg din opplevelse <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#tjenester" class="btn btn--outline">
+            Se hva vi tilbyr
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         INTRO
+    ══════════════════════════════════════ -->
+    <section class="intro" data-scroll-section>
+      <div class="intro__inner">
+        <p class="label" aria-hidden="true">Kokkeriet</p>
+
+        <h2 class="intro__title anim-fade-up">
+          Vi er ikke et cateringselskap.<br>
+          <em>Vi er din kulinariske partner.</em>
+        </h2>
+
+        <div class="intro__rule anim-rule" aria-hidden="true"></div>
+
+        <p class="intro__text anim-fade-up">
+          Fra første samtale til siste rett – vi er med deg hele veien. Ikke bare for å levere mat,
+          men for å skape en opplevelse som reflekterer akkurat deg og ditt selskap.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         TJENESTER
+    ══════════════════════════════════════ -->
+    <section class="services" id="tjenester" data-scroll-section>
+      <div class="services__inner">
+
+        <div class="services__hd">
+          <div class="anim-fade-up">
+            <p class="label label--gold">Tjenester</p>
+            <h2 class="services__title">Hva vi skaper</h2>
+          </div>
+          <p class="services__note anim-fade-up">
+            Alle oppdrag starter med en samtale.<br>
+            Vi lytter før vi planlegger.
+          </p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="s-card">
+            <div class="s-card__top">
+              <span class="s-card__num">01</span>
+              <div class="s-card__rule" aria-hidden="true"></div>
+            </div>
+            <h3 class="s-card__title">Private Dining</h3>
+            <p class="s-card__tag">Bordet er ditt. Kvelden er din.</p>
+            <p class="s-card__desc">
+              En eksklusiv matopplevelse skreddersydd til ditt selskap. Vi tar med oss kjøkkenet –
+              du tar med deg gjestene. Velg lokale selv, eller la oss hjelpe deg å finne det perfekte stedet.
+            </p>
+            <div class="s-card__ft">
+              <span class="s-card__note">Intime selskaper &nbsp;·&nbsp; 6–30 gjester</span>
+              <a href="#kontakt" class="s-card__link">Forespørsel →</a>
+            </div>
+          </article>
+
+          <article class="s-card">
+            <div class="s-card__top">
+              <span class="s-card__num">02</span>
+              <div class="s-card__rule" aria-hidden="true"></div>
+            </div>
+            <h3 class="s-card__title">Selskapscatering</h3>
+            <p class="s-card__tag">Fra intim middag til stort selskap.</p>
+            <p class="s-card__desc">
+              Vi håndterer alt – fra innkjøp og matlaging til opprigging og avrydding.
+              Kvaliteten er den samme enten det er 20 eller 200 gjester. Ingen snarveier. Ingen kompromisser.
+            </p>
+            <div class="s-card__ft">
+              <span class="s-card__note">Tilpasset alle typer anledninger</span>
+              <a href="#kontakt" class="s-card__link">Forespørsel →</a>
+            </div>
+          </article>
+
+          <article class="s-card">
+            <div class="s-card__top">
+              <span class="s-card__num">03</span>
+              <div class="s-card__rule" aria-hidden="true"></div>
+            </div>
+            <h3 class="s-card__title">Arrangementer</h3>
+            <p class="s-card__tag">Din begivenhet. Vår scene.</p>
+            <p class="s-card__desc">
+              Jubileer, lanseringer, feiringer og kick-offs. Vi bygger matopplevelsen rundt
+              arrangementet ditt – ikke omvendt. Ditt mål er målet. Maten vår understreker det.
+            </p>
+            <div class="s-card__ft">
+              <span class="s-card__note">Konseptutvikling inkludert</span>
+              <a href="#kontakt" class="s-card__link">Forespørsel →</a>
+            </div>
+          </article>
+
+          <article class="s-card">
+            <div class="s-card__top">
+              <span class="s-card__num">04</span>
+              <div class="s-card__rule" aria-hidden="true"></div>
+            </div>
+            <h3 class="s-card__title">Bedrift</h3>
+            <p class="s-card__tag">Profesjonalitet som smaker.</p>
+            <p class="s-card__desc">
+              Representasjonsmiddager, møtecatering og arbeidslunsjer som gjenspeiler
+              ambisjonsnivået til virksomheten din. For dem som forstår at detaljer teller.
+            </p>
+            <div class="s-card__ft">
+              <span class="s-card__note">Fast avtale eller enkeltoppdrag</span>
+              <a href="#kontakt" class="s-card__link">Forespørsel →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         FILOSOFI / SITAT
+    ══════════════════════════════════════ -->
+    <section class="quote" id="filosofi" data-scroll-section>
+      <div class="quote__inner">
+        <div class="quote__mark" aria-hidden="true" data-scroll data-scroll-speed="2">&ldquo;</div>
+        <blockquote class="quote__block anim-fade-up">
+          <p class="quote__text">
+            Vi har ikke sluppet taket i matgleden siden dag én. Den sitter i fingertuppene,
+            i valget av råvare, i presentasjonen på tallerkenen. Det er ikke jobb. Det er håndverk.
+          </p>
+          <footer class="quote__ft">
+            <div class="quote__rule" aria-hidden="true"></div>
+            <cite class="quote__cite">Kokkeriet — Filosofi</cite>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         OM OSS
+    ══════════════════════════════════════ -->
+    <section class="about" id="om-oss" data-scroll-section>
+      <div class="about__inner">
+
+        <div class="about__story">
+          <p class="label label--gold">Om oss</p>
+          <h2 class="about__title anim-from-left">
+            Vi begynte med ett spørsmål:
+            <em>Hva om mat kunne bety mer?</em>
+          </h2>
+          <div class="about__body anim-from-left">
+            <p>Kokkeriet ble til av et brennende ønske om å gjøre noe skikkelig. Ikke levere
+            catering-som-er-greit-nok – men å skape opplevelser som folk snakker om lenge
+            etter siste bit.</p>
+            <p>Vi kombinerer respekt for nordiske råvarer med et uredd og offensivt blikk på smak.
+            Vi er nysgjerrige. Vi er gjennomføringsdyktige. Og vi setter en ære i at alt vi leverer
+            holder mål – fra første til siste rett.</p>
+            <p>Kokkeriet sender ikke mat i gryter. Vi er en kulinarisk partner – til stede fra
+            planlegging til siste tallerken er ryddet.</p>
+          </div>
+          <a href="#kontakt" class="about__cta anim-from-left">
+            Ta kontakt med oss →
+          </a>
+        </div>
+
+        <div class="about__panel anim-from-right">
+          <div class="about__corner about__corner--tl" aria-hidden="true"></div>
+          <div class="about__corner about__corner--br" aria-hidden="true"></div>
+          <p class="about__panel-label">Vår tilnærming</p>
+          <div class="about__values">
+            <div class="about__val">
+              <div class="about__val-line" aria-hidden="true"></div>
+              <div>
+                <h4 class="about__val-title">Skreddersøm</h4>
+                <p class="about__val-text">Hvert oppdrag starter fra bunnen. Ingen maler. Ingen standardløsninger.</p>
+              </div>
+            </div>
+            <div class="about__val">
+              <div class="about__val-line" aria-hidden="true"></div>
+              <div>
+                <h4 class="about__val-title">Gjennomføring</h4>
+                <p class="about__val-text">Vi leverer det vi lover – punkt. Ingenting overlates til tilfeldighetene.</p>
+              </div>
+            </div>
+            <div class="about__val">
+              <div class="about__val-line" aria-hidden="true"></div>
+              <div>
+                <h4 class="about__val-title">Lidenskap</h4>
+                <p class="about__val-text">Det vi gjør, gjør vi fordi vi elsker det. Det merkes på tallerkenen.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         PILLARER
+    ══════════════════════════════════════ -->
+    <section class="pillars" data-scroll-section>
+      <div class="pillars__inner">
+        <div class="pillars__hd">
+          <p class="label">Hva vi tror på</p>
+          <h2 class="pillars__title anim-fade-up">
+            Tre ting vi aldri <em>går på kompromiss</em> på
+          </h2>
+        </div>
+        <div class="pillars__grid">
+          <div class="pillar anim-pillar">
+            <span class="pillar__num" aria-hidden="true">I</span>
+            <div class="pillar__rule" aria-hidden="true"></div>
+            <h3 class="pillar__title">Råvarer</h3>
+            <p class="pillar__sub">Vi velger med omhu</p>
+            <p class="pillar__text">
+              Norske og nordiske råvarer i sesong. Vi jobber tett med leverandører vi stoler på,
+              og vi sier nei til snarveier. Det høres enkelt ut. Det er det ikke – men det er verdt det.
+            </p>
+          </div>
+          <div class="pillar anim-pillar">
+            <span class="pillar__num" aria-hidden="true">II</span>
+            <div class="pillar__rule" aria-hidden="true"></div>
+            <h3 class="pillar__title">Håndverk</h3>
+            <p class="pillar__sub">Vi gjennomfører med presisjon</p>
+            <p class="pillar__text">
+              Hvert måltid er et resultat av timing, teknikk og oppmerksomhet. Kvalitet er ikke
+              et løfte – det er et resultat. Vi vet forskjellen.
+            </p>
+          </div>
+          <div class="pillar anim-pillar">
+            <span class="pillar__num" aria-hidden="true">III</span>
+            <div class="pillar__rule" aria-hidden="true"></div>
+            <h3 class="pillar__title">Opplevelse</h3>
+            <p class="pillar__sub">Vi tenker på deg</p>
+            <p class="pillar__text">
+              Du skal ikke tenke på logistikk, opprydding eller uforutsette situasjoner.
+              Det gjør vi. Du nyter øyeblikket. Det er hele poenget.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         KONTAKT
+    ══════════════════════════════════════ -->
+    <section class="contact" id="kontakt" data-scroll-section>
+      <div class="contact__inner">
+
+        <div class="contact__left">
+          <p class="label label--gold">Kontakt</p>
+          <h2 class="contact__title anim-fade-up">
+            La oss planlegge <em>noe minneverdig</em> sammen.
+          </h2>
+          <p class="contact__lead anim-fade-up">
+            Fortell oss om anledningen, antallet gjester og hva du drømmer om.
+            Vi svarer innen én virkedag med et uforpliktende tilbud.
+          </p>
+          <div class="contact__info anim-fade-up">
+            <div class="c-info">
+              <div class="c-info__line" aria-hidden="true"></div>
+              <div>
+                <p class="c-info__label">E-post</p>
+                <a href="mailto:velbekomme@kokkeriet.no" class="c-info__val">velbekomme@kokkeriet.no</a>
+              </div>
+            </div>
+            <div class="c-info">
+              <div class="c-info__line" aria-hidden="true"></div>
+              <div>
+                <p class="c-info__label">Telefon</p>
+                <a href="tel:+4792631000" class="c-info__val">+47 926 31 000</a>
+              </div>
+            </div>
+            <div class="c-info">
+              <div class="c-info__line" aria-hidden="true"></div>
+              <div>
+                <p class="c-info__label">Sted</p>
+                <p class="c-info__val">Trondheim, Norge</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__right anim-fade-up">
+          <!-- Form -->
+          <form class="form" id="contactForm" novalidate>
+            <div class="form__row">
+              <div class="form__g">
+                <label class="form__label" for="f-name">Navn *</label>
+                <input id="f-name" type="text" name="name" class="form__input" placeholder="Ditt navn" required />
+              </div>
+              <div class="form__g">
+                <label class="form__label" for="f-email">E-post *</label>
+                <input id="f-email" type="email" name="email" class="form__input" placeholder="din@epost.no" required />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__g">
+                <label class="form__label" for="f-phone">Telefon</label>
+                <input id="f-phone" type="tel" name="phone" class="form__input" placeholder="+47 000 00 000" />
+              </div>
+              <div class="form__g">
+                <label class="form__label" for="f-occasion">Anledning</label>
+                <select id="f-occasion" name="occasion" class="form__select">
+                  <option value="">Velg anledning</option>
+                  <option value="private-dining">Private Dining</option>
+                  <option value="catering">Selskapscatering</option>
+                  <option value="arrangement">Arrangement / Event</option>
+                  <option value="bedrift">Bedrift</option>
+                  <option value="annet">Annet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__g">
+              <label class="form__label" for="f-msg">Fortell oss mer</label>
+              <textarea id="f-msg" name="message" class="form__textarea" rows="5"
+                placeholder="Dato, antall gjester, ønsker, spørsmål – si gjerne hva du vil."></textarea>
+            </div>
+            <div class="form__actions">
+              <button type="submit" class="btn btn--gold">
+                Send forespørsel <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+              <p class="form__note">Uforpliktende &nbsp;·&nbsp; Svar innen én virkedag</p>
+            </div>
+          </form>
+
+          <!-- Success state (hidden by default) -->
+          <div class="form__ok" id="formOk" hidden>
+            <div class="form__ok-rule" aria-hidden="true"></div>
+            <h3 class="form__ok-title">Takk for din henvendelse.</h3>
+            <p class="form__ok-text">
+              Vi har mottatt meldingen din og tar kontakt innen én virkedag.
+              Vi gleder oss til å høre mer om din anledning.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <footer class="footer" data-scroll-section>
+      <div class="footer__inner">
+        <div class="footer__col">
+          <a href="#" class="footer__logo">Kokkeriet</a>
+          <p class="footer__tagline">
+            Gastronomiske opplevelser for dem som setter pris på detaljer.
+          </p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-label">Navigasjon</p>
+          <ul class="footer__nav">
+            <li><a href="#om-oss">Om oss</a></li>
+            <li><a href="#tjenester">Tjenester</a></li>
+            <li><a href="#filosofi">Filosofi</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-label">Kontakt</p>
+          <div class="footer__contact">
+            <a href="mailto:velbekomme@kokkeriet.no">velbekomme@kokkeriet.no</a>
+            <a href="tel:+4792631000">+47 926 31 000</a>
+            <p>Trondheim, Norge</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy" id="footerYear">© 2026 Kokkeriet AS. Alle rettigheter forbeholdt.</p>
+        <div class="footer__legal">
+          <a href="#">Personvern</a>
+          <a href="#">Informasjonskapsler</a>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /scroll-container -->
+
+
+  <!-- ─── Scripts ─── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
